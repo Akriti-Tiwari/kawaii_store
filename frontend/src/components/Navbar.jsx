@@ -49,9 +49,9 @@ const Navbar = () => {
 
         <nav className="hidden md:flex items-center gap-8">
           <NavLink to="/" testid="nav-home">Home</NavLink>
-          <NavLink to="/?cat=Bags" testid="nav-bags">Bags</NavLink>
-          <NavLink to="/?cat=Stationery" testid="nav-stationery">Stationery</NavLink>
-          <NavLink to="/?cat=Calculators" testid="nav-calculators">Calculators</NavLink>
+          <NavLink to="/bags" testid="nav-bags">Bags</NavLink>
+          <NavLink to="/stationery" testid="nav-stationery">Stationery</NavLink>
+          <NavLink to="/calculators" testid="nav-calculators">Calculators</NavLink>
           <NavLink to="/track" testid="nav-track">Track Order</NavLink>
         </nav>
 
